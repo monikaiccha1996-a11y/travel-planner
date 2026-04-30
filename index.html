@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Travel Planner | India & Dubai</title>
+    <meta name="description" content="Generate highly practical, personalized, and budget-optimized travel plans for India and Dubai.">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="bg-shape shape1"></div>
+    <div class="bg-shape shape2"></div>
+    
+    <main class="container">
+        <header class="header">
+            <h1>AI Travel Planner</h1>
+            <p>Exclusive, structured itineraries for India & Dubai.</p>
+        </header>
+
+        <section class="glass-panel form-panel">
+            <form id="travelForm">
+                <div class="grid-2">
+                    <div class="input-group">
+                        <label for="destination">Destination</label>
+                        <select id="destination" required>
+                            <option value="" disabled selected>Choose a location</option>
+                            <option value="India">India</option>
+                            <option value="Dubai">Dubai</option>
+                        </select>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="days">Number of Days</label>
+                        <input type="number" id="days" name="days" min="1" max="14" placeholder="e.g., 5" required>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="budget">Budget Estimate</label>
+                        <select id="budget" required>
+                            <option value="" disabled selected>Select Budget</option>
+                            <option value="Low">Low</option>
+                            <option value="Mid">Mid</option>
+                            <option value="High">High</option>
+                        </select>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="travelType">Travel Type</label>
+                        <select id="travelType" required>
+                            <option value="" disabled selected>Select Style</option>
+                            <option value="Luxury">Luxury</option>
+                            <option value="Budget">Budget</option>
+                            <option value="Family">Family</option>
+                            <option value="Adventure">Adventure</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="action-row">
+                    <button type="submit" id="submitBtn">Generate My Trip</button>
+                </div>
+            </form>
+        </section>
+
+        <section id="resultContainer" class="hidden">
+            <div id="loader" class="loader-container hidden">
+                <div class="spinner"></div>
+                <p>Crafting your perfect itinerary...</p>
+            </div>
+            
+            <div id="itineraryContent" class="glass-panel result-panel hidden">
+                <!-- Result gets appended here dynamically -->
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
